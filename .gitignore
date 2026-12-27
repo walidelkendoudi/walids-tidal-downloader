@@ -1,0 +1,57 @@
+# Swift build artifacts
+.build/
+.swiftpm/
+
+# Compiled applications and releases
+dist/
+*.app/
+*.dmg/
+*.pkg/
+
+# Historical backups
+backups/
+backup_before_tidal_rename/
+*.bak
+*.icon-backup
+
+# macOS temporary files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+secrets.json
+credentials.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+__pycache__/
+__pycache__/
+vendor/ffmpeg-build/
+
+# Historical development scripts
+build.sh.bak-*
+fit_window.sh
+fix_layout_auth.sh
+fix_v2.sh
+polish.sh
+redesign_v2.sh
+setup.sh
+update_checker.sh
+update_gui.sh
+
+# Local GPG keyring state
+vendor/ffmpeg-security/keyring/trustdb.gpg
+vendor/ffmpeg-security/keyring/pubring.kbx~

@@ -1,0 +1,14 @@
+prefix=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg
+exec_prefix=${prefix}
+libdir=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg/lib
+includedir=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 61.1.102
+Requires:
+Requires.private:
+Conflicts:
+Libs: -L${libdir}  -lavutil -lm -framework VideoToolbox -pthread -framework CoreFoundation -framework CoreMedia -framework CoreVideo -framework CoreServices
+Libs.private:
+Cflags: -I${includedir}

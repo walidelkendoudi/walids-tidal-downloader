@@ -1,0 +1,14 @@
+prefix=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg
+exec_prefix=${prefix}
+libdir=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg/lib
+includedir=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg/include
+
+Name: libavdevice
+Description: FFmpeg device handling library
+Version: 63.1.102
+Requires: libavfilter >= 12.1.102, libswscale >= 10.1.102, libavformat >= 63.1.102, libavcodec >= 63.1.102, libswresample >= 7.1.102, libavutil >= 61.1.102
+Requires.private:
+Conflicts:
+Libs: -L${libdir}  -lavdevice -framework AudioToolbox -framework CoreAudio -lm -framework AudioToolbox -pthread
+Libs.private:
+Cflags: -I${includedir}

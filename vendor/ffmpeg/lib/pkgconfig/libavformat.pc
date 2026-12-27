@@ -1,0 +1,14 @@
+prefix=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg
+exec_prefix=${prefix}
+libdir=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg/lib
+includedir=/Users/walidelken/tiddl-mac-swift/vendor/ffmpeg/include
+
+Name: libavformat
+Description: FFmpeg container format library
+Version: 63.1.102
+Requires: libavcodec >= 63.1.102, libswresample >= 7.1.102, libavutil >= 61.1.102
+Requires.private:
+Conflicts:
+Libs: -L${libdir}  -lavformat -lm -framework CoreFoundation -framework Security
+Libs.private:
+Cflags: -I${includedir}
