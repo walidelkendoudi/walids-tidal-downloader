@@ -176,7 +176,7 @@ application is locally signed rather than Developer ID notarized.
 ### Clone the repository
 
 ```bash
-git clone YOUR_PRIVATE_REPOSITORY_URL
+git clone https://github.com/walidelkendoudi/walids-tidal-downloader
 cd tiddl-mac-swift
 ```
 
@@ -285,13 +285,13 @@ Use only content you are authorized to access and download.
 
 ## Release Information
 
-**Current planned release:** v1.0.0
+**Current release:** v1.0.0
 
 **Release channel:** Stable
 
 **Distribution:** macOS DMG
 
-**Repository visibility:** Private
+**Repository visibility:** Public
 
 ---
 
